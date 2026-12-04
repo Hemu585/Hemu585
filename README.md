@@ -12,7 +12,7 @@
 
 ### Team radio
 
-Full-stack developer and AI builder. I take products from the first commit to a live site: storefronts, research tools, agents, and the odd experiment like a file store made of spreadsheet cells.
+Full-stack developer and AI builder. I take products from the first commit to a live site: storefronts, research tools and agents.
 
 [Content OS 2.0](https://github.com/Hemu585/contentos2) · [Cellulo](https://github.com/Hemu585/cellulo) · [Silvée](https://www.silveeparis.com) · [Campaign Context Agent](https://github.com/Hemu585/campaign-context-agent)
 
